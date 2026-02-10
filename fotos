@@ -1,1 +1,4 @@
 touch assets/.gitkeep
+git add assets
+git commit -m "Add fotos folder"
+git push
